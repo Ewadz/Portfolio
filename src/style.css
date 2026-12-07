@@ -2120,3 +2120,228 @@ footer button {
     margin-top: auto;
   }
 }
+/* Awards and recognitions — botanical laurel framing. */
+.achievements-section {
+  padding-top: 78px;
+}
+
+.achievements-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.achievements-heading-row .view-all-link {
+  margin: 0;
+}
+
+.achievements-showcase-title {
+  text-align: center;
+  font-size: clamp(30px, 3.6vw, 48px) !important;
+  letter-spacing: -.055em;
+  margin: 28px 0 48px !important;
+}
+
+.awards-showcase {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 38px 34px;
+  align-items: stretch;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.award-item {
+  position: relative;
+  min-width: 0;
+  min-height: 285px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 76px;
+  text-align: center;
+  background: transparent;
+  border: 0;
+  isolation: isolate;
+}
+
+.award-laurel {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: 50%;
+  width: min(100%, 470px);
+  height: 178px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  opacity: .58;
+  pointer-events: none;
+}
+
+.award-laurel svg {
+  display: block;
+  flex: 0 0 auto;
+  width: 68px;
+  height: 150px;
+  overflow: visible;
+  fill: currentColor;
+}
+
+.award-laurel svg:last-child {
+  transform: scaleX(-1);
+}
+
+.award-laurel .laurel-stem {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+}
+
+.award-laurel .laurel-leaf {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: .55;
+  stroke-linejoin: round;
+}
+
+.award-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.award-image,
+.award-symbol {
+  width: 86px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--soft);
+}
+
+.award-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.award-symbol {
+  color: var(--text);
+}
+
+.award-content h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+}
+
+.award-organization {
+  color: var(--muted);
+  font: 11px "Space Mono", monospace;
+}
+
+.award-content p {
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.award-date {
+  display: inline-flex;
+  margin-top: 8px;
+  color: var(--muted);
+  font: 10px "Space Mono", monospace;
+}
+
+.award-content .award-link {
+  margin-top: 12px;
+}
+
+.awards-showcase-all {
+  margin-top: 28px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.awards-showcase-all .award-item {
+  min-height: 300px;
+}
+
+.award-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+  font: 10px "Space Mono", monospace;
+  letter-spacing: .05em;
+}
+
+.award-link:hover {
+  border-color: var(--text);
+}
+
+@media (max-width: 650px) {
+  .achievements-heading-row {
+    align-items: flex-start;
+  }
+
+  .achievements-heading-row .view-all-link {
+    font-size: 9px;
+    white-space: normal;
+    text-align: right;
+  }
+
+  .achievements-showcase-title {
+    margin: 22px 0 28px !important;
+  }
+
+  .awards-showcase,
+  .awards-showcase-all {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .award-item,
+  .awards-showcase-all .award-item {
+    min-height: 245px;
+    padding: 20px 48px;
+  }
+
+  .award-content {
+    max-width: 300px;
+  }
+
+  .award-content h3 {
+    font-size: 16px;
+  }
+
+  .award-content p {
+    font-size: 11px;
+  }
+
+  .award-laurel {
+    width: calc(100% - 4px);
+    height: 148px;
+    opacity: .32;
+  }
+
+  .award-laurel svg {
+    width: 34px;
+    height: 118px;
+  }
+}

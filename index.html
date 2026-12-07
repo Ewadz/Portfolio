@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 
@@ -6,12 +7,54 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="theme-color" content="#f8f8f6" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
-    <title>Eduard M. — Portfolio</title>
+    <title>Eduard M.</title>
 </head>
 
 <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-</body>
 
-</html> 
+    <script type="module" src="/src/main.jsx"></script>
+
+    
+<script>
+    const sectionTitles = {
+        home: "Home",
+        about: "About",
+        projects: "Projects",
+        skills: "Skills",
+        certifications: "Certifications",
+        achievements: "Achievements",
+        contact: "Contact"
+    };
+
+    function updatePageTitle() {
+        const sections = Object.keys(sectionTitles)
+            .map(id => document.getElementById(id))
+            .filter(Boolean);
+
+        if (!sections.length) return;
+
+        const offset = 160;
+        let currentSection = sections[0];
+
+        for (const section of sections) {
+            if (section.getBoundingClientRect().top <= offset) {
+                currentSection = section;
+            } else {
+                break;
+            }
+        }
+
+        document.title =
+            `${sectionTitles[currentSection.id]} — Eduard M.`;
+    }
+
+    window.addEventListener("scroll", updatePageTitle);
+    window.addEventListener("load", updatePageTitle);
+    window.addEventListener("hashchange", updatePageTitle);
+
+    setTimeout(updatePageTitle, 500);
+</script>
+</body>
+</html>
+

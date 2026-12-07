@@ -130,10 +130,12 @@ function answer(q) {
   const scope = "Sorry, I can only help with questions about Eduard's portfolio, projects, skills, education, certifications, achievements, CV, and professional background. You can also ask me to navigate to a section.";
 
   if (!question) return "Hi! I'm ECHO, Eduard's portfolio assistant. Ask about his projects, skills, education, certifications, or achievements—or ask me to take you to a section.";
-  if (/^(hi|hello|hey|hiya|howdy|greetings|good\s*morning|good\s*afternoon|good\s*evening|good\s*day|goodday|what'?s\s*up|whats\s*up|wassup)(\s+echo)?[!?.\s]*$/i.test(q.trim()) ||/^(echo[\s,]+)(hi|hello|hey|good\s*day|goodday|what'?s\s*up|whats\s*up)[!?.\s]*$/i.test(q.trim())) {
-    return "Hello! 👋 I'm ECHO, Eduard's portfolio assistant. How are you today? How can I help you explore his work?";}
+  if (/^(hi|hello|hey|hiya|howdy|greetings|good\s*morning|good\s*afternoon|good\s*evening|good\s*day|goodday|what'?s\s*up|whats\s*up|wassup)(\s+echo)?[!?.\s]*$/i.test(q.trim()) || /^(echo[\s,]+)(hi|hello|hey|good\s*day|goodday|what'?s\s*up|whats\s*up)[!?.\s]*$/i.test(q.trim())) {
+    return "Hello! 👋 I'm ECHO, Eduard's portfolio assistant. How are you today? How can I help you explore his work?";
+  }
   if (/^(how are you|how r u|how's it going|how are things|are you okay)(\s+echo)?[!?.\s]*$/i.test(q.trim())) {
-    return "I'm doing great, thanks for asking! 😊 I'm ready to help you explore Eduard's portfolio. What would you like to know?";}
+    return "I'm doing great, thanks for asking! 😊 I'm ready to help you explore Eduard's portfolio. What would you like to know?";
+  }
   if (has(/\b(thanks|thank you|thankyou|appreciate it)\b/))
     return "You're very welcome! 😊 Is there anything else you'd like to know about Eduard's portfolio?";
   if (has(/\b(who are you|what are you|are you ai|what can you do|help me|your name)\b/))
@@ -507,13 +509,13 @@ function App() {
         </aside>
         <main>
           <header className="mobilebar">
-          <button onClick={() => setMobile(true)} 
+            <button onClick={() => setMobile(true)}
               aria-label="Open navigation menu">
-        <Menu />
-          </button>
-          <b>Eduard.dev</b>
-          <span className="mobilebar-spacer" aria-hidden="true" />
-        </header>
+              <Menu />
+            </button>
+            <b>Eduard.dev</b>
+            <span className="mobilebar-spacer" aria-hidden="true" />
+          </header>
           <div className="main-inner">
             {page === "home" ? (<>
               <section id="home" className="hero">
@@ -843,35 +845,55 @@ function App() {
                   A collection of credentials earned through continuous learning and professional development.
                 </p>
               </section>
-              <section id="achievements" className="section">
-                <div className="section-top">
-                  <div>
-                    <div className="section-label">// 05 — RECOGNITION</div>
-                    <h2>Achievements<span className="dot">.</span></h2>
-                  </div>
+              <section id="achievements" className="section achievements-section">
+                <div className="achievements-heading-row">
+                  <div className="section-label">// 05 — RECOGNITION</div>
                   <button className="view-all-link" onClick={() => openPage("achievements")}>
                     VIEW ALL ACHIEVEMENTS <ArrowUpRight size={16} />
                   </button>
                 </div>
-                {achievements.filter((a) => a.featured !== false).length ? (
-                  <div className="achievement-grid">
-                    {achievements.filter((a) => a.featured !== false).slice(0, 2).map((a) => (
-                      <article className="achievement-card" key={a.id || a.title}>
-                        {a.image ? <div className="achievement-image"><img src={a.image} alt={a.title} loading="lazy" /></div> : <div className="achievement-symbol"><Award size={30} /></div>}
-                        <div className="achievement-info">
-                          <div className="project-meta">{a.organization}</div>
+                <h2 className="achievements-showcase-title">Awards and Recognitions<span className="dot">.</span></h2>
+                {achievements.filter((a) => a.featured === true).length ? (
+                  <div className="awards-showcase">
+                    {achievements.filter((a) => a.featured === true).map((a) => (
+                      <article className="award-item" key={a.id || a.title}>
+                        <div className="award-laurel" aria-hidden="true">
+                          <svg viewBox="0 0 90 190" focusable="false" aria-hidden="true">
+                            <path className="laurel-stem" d="M78 182 C39 151 17 102 27 12" />
+                            <path className="laurel-leaf" d="M29 29 C17 28 9 19 7 7 C20 9 29 17 29 29Z" />
+                            <path className="laurel-leaf" d="M27 43 C38 32 50 31 60 36 C52 47 39 51 27 43Z" />
+                            <path className="laurel-leaf" d="M24 59 C12 57 5 49 2 38 C15 40 24 48 24 59Z" />
+                            <path className="laurel-leaf" d="M23 75 C35 64 48 64 58 69 C49 80 36 84 23 75Z" />
+                            <path className="laurel-leaf" d="M26 92 C14 90 7 82 5 71 C18 73 26 81 26 92Z" />
+                            <path className="laurel-leaf" d="M31 109 C44 98 57 99 67 105 C57 116 44 119 31 109Z" />
+                            <path className="laurel-leaf" d="M39 127 C27 125 20 117 19 106 C32 108 39 116 39 127Z" />
+                            <path className="laurel-leaf" d="M49 145 C62 135 75 137 83 143 C72 153 60 156 49 145Z" />
+                          </svg>
+                          <svg viewBox="0 0 90 190" focusable="false" aria-hidden="true">
+                            <path className="laurel-stem" d="M78 182 C39 151 17 102 27 12" />
+                            <path className="laurel-leaf" d="M29 29 C17 28 9 19 7 7 C20 9 29 17 29 29Z" />
+                            <path className="laurel-leaf" d="M27 43 C38 32 50 31 60 36 C52 47 39 51 27 43Z" />
+                            <path className="laurel-leaf" d="M24 59 C12 57 5 49 2 38 C15 40 24 48 24 59Z" />
+                            <path className="laurel-leaf" d="M23 75 C35 64 48 64 58 69 C49 80 36 84 23 75Z" />
+                            <path className="laurel-leaf" d="M26 92 C14 90 7 82 5 71 C18 73 26 81 26 92Z" />
+                            <path className="laurel-leaf" d="M31 109 C44 98 57 99 67 105 C57 116 44 119 31 109Z" />
+                            <path className="laurel-leaf" d="M39 127 C27 125 20 117 19 106 C32 108 39 116 39 127Z" />
+                            <path className="laurel-leaf" d="M49 145 C62 135 75 137 83 143 C72 153 60 156 49 145Z" />
+                          </svg>
+                        </div>
+                        <div className="award-content">
+                          {a.image ? <div className="award-image"><img src={a.image} alt={`${a.title} award`} loading="lazy" /></div> : <div className="award-symbol"><Award size={30} /> </div>}
                           <h3>{a.title}</h3>
+                          <div className="award-organization">{a.organization}</div>
                           {a.description && <p>{a.description}</p>}
-                          <div className="achievement-actions">
-                            {a.date && <span className="cert-tag">{a.date}</span>}
-                            {a.url && <a className="text-link" href={a.url} target="_blank" rel="noopener noreferrer">View achievement <ExternalLink size={14} /></a>}
-                          </div>
+                          {a.date && <span className="award-date">{a.date}</span>}
+                          {a.url && <a href={a.url} target="_blank" rel="noopener noreferrer" className="award-link">VIEW ACHIEVEMENT <ArrowUpRight size={13} /></a>}
                         </div>
                       </article>
                     ))}
                   </div>
                 ) : (
-                  <p className="section-intro">Awards, recognition, competitions, and milestones will appear here as they are added.</p>
+                  <p className="section-intro">Select achievements in src/data.js by setting featured: true.</p>
                 )}
                 <p className="small-note">A collection of milestones and accomplishments throughout my academic and professional journey.</p>
               </section>
@@ -967,19 +989,44 @@ function App() {
                 {achievements.length ? (
                   <>
                     <div className="credential-group-title achievement-group-title">
-                      <span>ACHIEVEMENTS</span>
+                      <span>AWARDS AND RECOGNITIONS</span>
                       <span>{String(achievements.length).padStart(2, "0")}</span>
                     </div>
-                    <div className="credential-grid achievement-credential-grid">
+                    <div className="awards-showcase awards-showcase-all">
                       {achievements.map((a) => (
-                        <article className="credential-card achievement-credential-card" key={a.id || a.title}>
-                          <div className="credential-icon achievement-credential-icon">
-                            {a.image ? <img src={a.image} alt={a.title} loading="lazy" onError={e => { e.currentTarget.style.display = "none"; }} /> : <Award size={28} />}
+                        <article className="award-item" key={a.id || a.title}>
+                          <div className="award-laurel" aria-hidden="true">
+                            <svg viewBox="0 0 90 190" focusable="false" aria-hidden="true">
+                              <path className="laurel-stem" d="M78 182 C39 151 17 102 27 12" />
+                              <path className="laurel-leaf" d="M29 29 C17 28 9 19 7 7 C20 9 29 17 29 29Z" />
+                              <path className="laurel-leaf" d="M27 43 C38 32 50 31 60 36 C52 47 39 51 27 43Z" />
+                              <path className="laurel-leaf" d="M24 59 C12 57 5 49 2 38 C15 40 24 48 24 59Z" />
+                              <path className="laurel-leaf" d="M23 75 C35 64 48 64 58 69 C49 80 36 84 23 75Z" />
+                              <path className="laurel-leaf" d="M26 92 C14 90 7 82 5 71 C18 73 26 81 26 92Z" />
+                              <path className="laurel-leaf" d="M31 109 C44 98 57 99 67 105 C57 116 44 119 31 109Z" />
+                              <path className="laurel-leaf" d="M39 127 C27 125 20 117 19 106 C32 108 39 116 39 127Z" />
+                              <path className="laurel-leaf" d="M49 145 C62 135 75 137 83 143 C72 153 60 156 49 145Z" />
+                            </svg>
+                            <svg viewBox="0 0 90 190" focusable="false" aria-hidden="true">
+                              <path className="laurel-stem" d="M78 182 C39 151 17 102 27 12" />
+                              <path className="laurel-leaf" d="M29 29 C17 28 9 19 7 7 C20 9 29 17 29 29Z" />
+                              <path className="laurel-leaf" d="M27 43 C38 32 50 31 60 36 C52 47 39 51 27 43Z" />
+                              <path className="laurel-leaf" d="M24 59 C12 57 5 49 2 38 C15 40 24 48 24 59Z" />
+                              <path className="laurel-leaf" d="M23 75 C35 64 48 64 58 69 C49 80 36 84 23 75Z" />
+                              <path className="laurel-leaf" d="M26 92 C14 90 7 82 5 71 C18 73 26 81 26 92Z" />
+                              <path className="laurel-leaf" d="M31 109 C44 98 57 99 67 105 C57 116 44 119 31 109Z" />
+                              <path className="laurel-leaf" d="M39 127 C27 125 20 117 19 106 C32 108 39 116 39 127Z" />
+                              <path className="laurel-leaf" d="M49 145 C62 135 75 137 83 143 C72 153 60 156 49 145Z" />
+                            </svg>
                           </div>
-                          <h3>{a.title}</h3>
-                          <span className="credential-issuer">{a.organization}</span>
-                          {a.description && <p>{a.description}</p>}
-                          {a.url ? <a href={a.url} target="_blank" rel="noopener noreferrer" className="credential-verify">Verify<ArrowUpRight size={13} /></a> : <span className="credential-issuer">Details link not added</span>}
+                          <div className="award-content">
+                            {a.image ? <div className="award-image"><img src={a.image} alt={`${a.title} award`} loading="lazy" /> </div> : <div className="award-symbol"><Award size={30} /></div>}
+                            <h3>{a.title}</h3>
+                            <div className="award-organization">{a.organization}</div>
+                            {a.description && <p>{a.description}</p>}
+                            {a.date && <span className="award-date">{a.date}</span>}
+                            {a.url && <a href={a.url} target="_blank" rel="noopener noreferrer" className="award-link">VIEW ACHIEVEMENT <ArrowUpRight size={13} /></a>}
+                          </div>
                         </article>
                       ))}
                     </div>
