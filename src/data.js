@@ -8,7 +8,7 @@ export const profile = {
   github: "https://github.com/Ewadz",
   linkedin: "https://www.linkedin.com/in/eduard-matubaran-15383912b/",
   resume: "/resume.pdf",
-  availability: "Software Engineer Intern at \n A. Macalindong Group of Companies (AMGC)",
+  availability: "Software Engineer Intern at\nA. Macalindong Group of Companies (AMGC)",
 };
 
 // Projects appear in the same order as this array.
