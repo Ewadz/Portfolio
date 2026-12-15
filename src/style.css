@@ -2345,3 +2345,7 @@ footer button {
     height: 118px;
   }
 }
+.availability-text {
+  white-space: pre-line;
+}
+
