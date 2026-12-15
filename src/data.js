@@ -8,11 +8,10 @@ export const profile = {
   github: "https://github.com/Ewadz",
   linkedin: "https://www.linkedin.com/in/eduard-matubaran-15383912b/",
   resume: "/resume.pdf",
-  availability: "Software Engineer Intern at\nA. Macalindong Group of Companies (AMGC)",
+  availability: "Software Engineer Intern at <br> </br>A. Macalindong Group of Companies (AMGC)",
 };
 
-// Projects appear in the same order as this array.
-// Add your newest project at the top.
+//ADD Projects 
 export const projects = [
   {
     id: "macroid",
@@ -69,6 +68,7 @@ export const projects = [
   },
 ];
 
+//Add certifications
 export const certifications = [
   {
     name: "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
@@ -130,8 +130,7 @@ export const certifications = [
   },
 ];
 
-// Achievements are separate from certifications.
-// Add actual awards, recognition, competitions, or milestones here.
+//Add achievements
 export const achievements = [
   {
   id: "achievement-1",
@@ -156,6 +155,7 @@ export const achievements = [
 
 ];
 
+// Add skills
 export const skills = [
   {
     title: "Development",
