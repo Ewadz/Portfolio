@@ -8,7 +8,8 @@ export const profile = {
   github: "https://github.com/Ewadz",
   linkedin: "https://www.linkedin.com/in/eduard-matubaran-15383912b/",
   resume: "/resume.pdf",
-  availability: "Software Engineer Intern at \n A. Macalindong Group of Companies (AMGC)",
+  availability: "Software Engineer Intern at",
+  availability: "A. Macalindong Group of Companies (AMGC)",
 };
 
 //ADD Projects 
