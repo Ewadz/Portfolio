@@ -67,16 +67,6 @@ export const projects = [
     details:
       "A student desktop project for seafood selling and buying workflows.",
   },
-  {
-    id: "ST",
-    name: "Simple Inventory Tracker",
-    type: "Mobile App",
-    description: "A mobile app that track inventory, items clothes. etc.",
-    stack: ["Flutter, Dart, SQL"],
-    image: "/project",
-    details:
-      "A simple mobile app tracker that track inventory, items clothes, password, etc.",
-  }
 ];
 
 //Add certifications
@@ -139,6 +129,24 @@ export const certifications = [
     detail: "Experienced in guiding applications through the full Software Development Life Cycle (SDLC), from initial project planning and systems analysis to architectural design.",
     url: "https://coursera.org/share/39127be992cd4565216daec34809e5c8",
   },
+  {
+    name: "Certificate of participation in INNOVATION CHALLENGE IN MSEUF",
+    category: "Certificate of Participation",
+    issued: "May 2025",
+    image: "/badges/participation.png",
+    issuer: "MSEUF Research Publication Incubation, & Utilization Center",
+    detail: "An innovation where we spark a sustainable future",
+    url: "",
+  },
+  {
+    name: "Certificate of participation in OpenIT bootcamp",
+    category: "Certificate of Participation",
+    issued: "May 2026",
+    image: "/badges/participation2.png",
+    issuer: "OpenIT",
+    detail: "Applied Full Stack and Data Science Bootcamp 2026: Data Science Track",
+    url: "",
+  }
 ];
 
 //Add achievements
