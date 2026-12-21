@@ -99,6 +99,7 @@ export const certifications = [
     issuer: "Microsoft via Coursera",
     detail: "Build a robust understanding of software quality assurance and the critical role testing plays within the Software Development Life Cycle (SDLC).",
     url: "https://coursera.org/share/7dd624551ca09795dccd5554bd9e84b1",
+    featured: false,
   },
   {
     name: "Software Engineering",
@@ -128,6 +129,7 @@ export const certifications = [
     issuer: "The Hong Kong University of Science and Technology via Coursera",
     detail: "Experienced in guiding applications through the full Software Development Life Cycle (SDLC), from initial project planning and systems analysis to architectural design.",
     url: "https://coursera.org/share/39127be992cd4565216daec34809e5c8",
+    featured: false,
   },
   {
     name: "INNOVATION CHALLENGE IN MSEUF",
@@ -137,6 +139,7 @@ export const certifications = [
     issuer: "MSEUF Research Publication Incubation, & Utilization Center",
     detail: "An innovation where we spark a sustainable future",
     url: "https://kommodo.ai/i/hwCEQ9b5Wk0kHRJcFEV5",
+    featured: false,
   },
   {
     name: "OpenIT bootcamp",
@@ -146,6 +149,7 @@ export const certifications = [
     issuer: "OpenIT",
     detail: "Applied Full Stack and Data Science Bootcamp 2026: Data Science Track",
     url: "https://credsverse.com/credentials/e46e9bb7-4897-43ff-a3a0-a977c28adf72?preview=1",
+    featured: false,
   }
 
 ];
