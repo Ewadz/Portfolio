@@ -67,6 +67,16 @@ export const projects = [
     details:
       "A student desktop project for seafood selling and buying workflows.",
   },
+  {
+    id: "ST",
+    name: "Simple Inventory Tracker",
+    type: "Mobile App",
+    description: "A mobile app that track inventory, items clothes. etc.",
+    stack: ["Flutter, Dart, SQL"],
+    image: "/project",
+    details:
+      "A simple mobile app tracker that track inventory, items clothes, password, etc.",
+  }
 ];
 
 //Add certifications
