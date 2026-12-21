@@ -130,23 +130,24 @@ export const certifications = [
     url: "https://coursera.org/share/39127be992cd4565216daec34809e5c8",
   },
   {
-    name: "Certificate of participation in INNOVATION CHALLENGE IN MSEUF",
+    name: "INNOVATION CHALLENGE IN MSEUF",
     category: "Certificate of Participation",
     issued: "May 2025",
     image: "/badges/participation.png",
     issuer: "MSEUF Research Publication Incubation, & Utilization Center",
     detail: "An innovation where we spark a sustainable future",
-    url: "",
+    url: "https://kommodo.ai/i/hwCEQ9b5Wk0kHRJcFEV5",
   },
   {
-    name: "Certificate of participation in OpenIT bootcamp",
+    name: "OpenIT bootcamp",
     category: "Certificate of Participation",
     issued: "May 2026",
     image: "/badges/participation2.png",
     issuer: "OpenIT",
     detail: "Applied Full Stack and Data Science Bootcamp 2026: Data Science Track",
-    url: "",
+    url: "https://credsverse.com/credentials/e46e9bb7-4897-43ff-a3a0-a977c28adf72?preview=1",
   }
+
 ];
 
 //Add achievements
